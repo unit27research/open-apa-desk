@@ -42,6 +42,6 @@
     "@types/google-apps-script": "^2.0.9",
     "esbuild": "^0.28.0",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.8"
+    "vitest": "^4.1.9"
   }
 }
